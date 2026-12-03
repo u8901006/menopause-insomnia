@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Menopause Insomnia &middot; 更年期失眠文獻日報 &middot; 2026年12月4日</title>
+<meta name="description" content="2026年12月4日 更年期失眠文獻日報，由 AI 自動彙整 PubMed 最新論文"/>
+<style>
+  :root { --bg: #f6f1e8; --surface: #fffaf2; --line: #d8c5ab; --text: #2b2118; --muted: #766453; --accent: #8c4f2b; --accent-soft: #ead2bf; --card-bg: color-mix(in srgb, var(--surface) 92%, white); }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: radial-gradient(circle at top, #fff6ea 0, var(--bg) 55%, #ead8c6 100%); color: var(--text); font-family: "Noto Sans TC", "PingFang TC", "Helvetica Neue", Arial, sans-serif; min-height: 100vh; overflow-x: hidden; }
+  .container { position: relative; z-index: 1; max-width: 880px; margin: 0 auto; padding: 60px 32px 80px; }
+  header { display: flex; align-items: center; gap: 16px; margin-bottom: 52px; animation: fadeDown 0.6s ease both; }
+  .logo { width: 48px; height: 48px; border-radius: 14px; background: var(--accent); display: flex; align-items: center; justify-content: center; font-size: 22px; flex-shrink: 0; box-shadow: 0 4px 20px rgba(140,79,43,0.25); }
+  .header-text h1 { font-size: 22px; font-weight: 700; color: var(--text); letter-spacing: -0.3px; }
+  .header-meta { display: flex; gap: 8px; margin-top: 6px; flex-wrap: wrap; align-items: center; }
+  .badge { display: inline-block; padding: 3px 10px; border-radius: 20px; font-size: 11px; letter-spacing: 0.3px; }
+  .badge-date { background: var(--accent-soft); border: 1px solid var(--line); color: var(--accent); }
+  .badge-count { background: rgba(140,79,43,0.06); border: 1px solid var(--line); color: var(--muted); }
+  .badge-source { background: transparent; color: var(--muted); font-size: 11px; padding: 0 4px; }
+  .summary-card { background: var(--card-bg); border: 1px solid var(--line); border-radius: 24px; padding: 28px 32px; margin-bottom: 32px; box-shadow: 0 20px 60px rgba(61,36,15,0.06); animation: fadeUp 0.5s ease 0.1s both; }
+  .summary-card h2 { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.6px; color: var(--accent); margin-bottom: 16px; }
+  .summary-text { font-size: 15px; line-height: 1.8; color: var(--text); }
+  .section { margin-bottom: 36px; animation: fadeUp 0.5s ease both; }
+  .section-title { display: flex; align-items: center; gap: 10px; font-size: 17px; font-weight: 700; color: var(--text); margin-bottom: 16px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+  .section-icon { width: 28px; height: 28px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 14px; flex-shrink: 0; background: var(--accent-soft); }
+  .news-card { background: var(--card-bg); border: 1px solid var(--line); border-radius: 24px; padding: 22px 26px; margin-bottom: 12px; box-shadow: 0 8px 30px rgba(61,36,15,0.04); transition: background 0.2s, border-color 0.2s, transform 0.2s; }
+  .news-card:hover { transform: translateY(-2px); box-shadow: 0 12px 40px rgba(61,36,15,0.08); }
+  .news-card.featured { border-left: 3px solid var(--accent); }
+  .news-card.featured:hover { border-color: var(--accent); }
+  .card-header { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; }
+  .rank-badge { background: var(--accent); color: #fff7f0; font-weight: 700; font-size: 12px; padding: 2px 8px; border-radius: 6px; }
+  .emoji-icon { font-size: 18px; }
+  .card-header-row { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .emoji-sm { font-size: 14px; }
+  .news-card h3 { font-size: 15px; font-weight: 600; color: var(--text); margin-bottom: 8px; line-height: 1.5; }
+  .journal-source { font-size: 12px; color: var(--accent); margin-bottom: 8px; opacity: 0.8; }
+  .news-card p { font-size: 13.5px; line-height: 1.75; color: var(--muted); }
+  .card-footer { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+  .tag { padding: 2px 9px; background: var(--accent-soft); border-radius: 999px; font-size: 11px; color: var(--accent); }
+  .news-card a { font-size: 12px; color: var(--accent); text-decoration: none; opacity: 0.7; margin-left: auto; }
+  .news-card a:hover { opacity: 1; }
+  .utility-high { color: #5a7a3a; font-size: 11px; font-weight: 600; padding: 2px 8px; background: rgba(90,122,58,0.1); border-radius: 4px; }
+  .utility-mid { color: #9f7a2e; font-size: 11px; font-weight: 600; padding: 2px 8px; background: rgba(159,122,46,0.1); border-radius: 4px; }
+  .utility-low { color: var(--muted); font-size: 11px; font-weight: 600; padding: 2px 8px; background: rgba(118,100,83,0.08); border-radius: 4px; }
+  .utility-sm { font-size: 10px; }
+  .pico-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 12px; padding: 12px; background: rgba(255,253,249,0.8); border-radius: 14px; border: 1px solid var(--line); }
+  .pico-item { display: flex; gap: 8px; align-items: baseline; }
+  .pico-label { font-size: 10px; font-weight: 700; color: #fff7f0; background: var(--accent); padding: 2px 6px; border-radius: 4px; flex-shrink: 0; }
+  .pico-text { font-size: 12px; color: var(--muted); line-height: 1.4; }
+  .keywords-section { margin-bottom: 36px; }
+  .keywords { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+  .keyword { padding: 5px 14px; background: var(--accent-soft); border: 1px solid var(--line); border-radius: 20px; font-size: 12px; color: var(--accent); cursor: default; transition: background 0.2s; }
+  .keyword:hover { background: rgba(140,79,43,0.18); }
+  .topic-section { margin-bottom: 36px; }
+  .topic-row { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+  .topic-name { font-size: 13px; color: var(--muted); width: 110px; flex-shrink: 0; text-align: right; }
+  .topic-bar-bg { flex: 1; height: 8px; background: var(--line); border-radius: 4px; overflow: hidden; }
+  .topic-bar { height: 100%; background: linear-gradient(90deg, var(--accent), #c47a4a); border-radius: 4px; transition: width 0.6s ease; }
+  .topic-count { font-size: 12px; color: var(--accent); width: 24px; }
+  .links-section { margin-top: 48px; display: flex; flex-direction: column; gap: 12px; animation: fadeUp 0.5s ease 0.4s both; }
+  .link-card { display: flex; align-items: center; gap: 14px; padding: 18px 24px; background: var(--card-bg); border: 1px solid var(--line); border-radius: 24px; text-decoration: none; color: var(--text); transition: all 0.2s; box-shadow: 0 8px 30px rgba(61,36,15,0.04); }
+  .link-card:hover { border-color: var(--accent); transform: translateY(-2px); box-shadow: 0 12px 40px rgba(61,36,15,0.08); }
+  .link-icon { font-size: 28px; flex-shrink: 0; }
+  .link-info { flex: 1; }
+  .link-name { font-size: 15px; font-weight: 700; color: var(--text); }
+  .link-desc { font-size: 12px; color: var(--muted); margin-top: 2px; }
+  .link-arrow { font-size: 18px; color: var(--accent); font-weight: 700; }
+  footer { margin-top: 32px; padding-top: 22px; border-top: 1px solid var(--line); font-size: 11.5px; color: var(--muted); display: flex; justify-content: space-between; animation: fadeUp 0.5s ease 0.5s both; }
+  footer a { color: var(--muted); text-decoration: none; }
+  footer a:hover { color: var(--accent); }
+  @keyframes fadeDown { from { opacity: 0; transform: translateY(-16px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+  @media (max-width: 600px) { .container { padding: 36px 18px 60px; } .summary-card, .news-card { padding: 20px 18px; } .pico-grid { grid-template-columns: 1fr; } footer { flex-direction: column; gap: 6px; text-align: center; } .topic-name { width: 80px; font-size: 11px; } .links-section { gap: 8px; } .link-card { padding: 14px 18px; } }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <div class="logo">🌙</div>
+    <div class="header-text">
+      <h1>Menopause Insomnia &middot; 更年期失眠文獻日報</h1>
+      <div class="header-meta">
+        <span class="badge badge-date">📅 2026年12月4日</span>
+        <span class="badge badge-count">📚 24 篇文獻</span>
+        <span class="badge badge-source">Powered by PubMed + NVIDIA Nemotron</span>
+      </div>
+    </div>
+  </header>
+
+  <div class="summary-card">
+    <h2>📊 今日文獻趨勢</h2>
+    <p class="summary-text">今日文獻聚焦於更年期過渡期的神經生物學機制（腦代謝、發炎老化）與非荷爾蒙療法指引，並強調睡眠品質作為連結血管舒縮症狀、心代謝風險與認知衰退的關鍵中介因子。</p>
+  </div>
+
+  <div class="section"><div class="section-title"><span class="section-icon">⭐</span>今日精選 TOP Picks</div><div class="news-card featured">
+      <div class="card-header">
+        <span class="rank-badge">#1</span>
+        <span class="emoji-icon">🧠</span>
+        <span class="utility-high">高實用性</span>
+      </div>
+      <h3>更年期與神經內科：臨床核心指引</h3>
+      <p class="journal-source">Neurology. Clinical practice &middot; Menopause and Neurology: Clinical Essentials</p>
+      <p>提供神經科醫師診療更年期女性的實務指引，整合荷爾蒙變動對癲癇、偏頭痛、多發性硬化症及睡眠障礙的影響，強調跨科合作必要性。</p>
+      <div class="pico-grid">
+           <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">經歷更年期過渡期至絕經後的成年女性，特別是合併神經系統疾病者</span></div>
+           <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">綜合性臨床評估與管理策略（含荷爾蒙療法風險效益評估、非荷爾蒙藥物、生活型態干預）</span></div>
+           <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">傳統單一專科視角或忽視更年期因素的標準神經科照護</span></div>
+           <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">優化神經系統症狀控制、改善睡眠與認知功能、降低長期神經退化風險</span></div>
+         </div>
+      <div class="card-footer">
+        <span class="tag">更年期過渡期</span><span class="tag">神經內分泌</span><span class="tag">睡眠障礙</span><span class="tag">認知功能</span><span class="tag">荷爾蒙療法</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/42913453/" target="_blank" rel="noopener">閱讀原文 &rarr;</a>
+      </div>
+    </div>
+<div class="news-card featured">
+      <div class="card-header">
+        <span class="rank-badge">#2</span>
+        <span class="emoji-icon">📋</span>
+        <span class="utility-high">高實用性</span>
+      </div>
+      <h3>歐洲婦科學會非荷爾蒙處理更年期症狀共識聲明</h3>
+      <p class="journal-source">Gynecological endocrinology &middot; Non-hormonal management of menopause symptoms-the statement of the European Society of Gynecology</p>
+      <p>歐洲權威學會發布非荷爾蒙療法指引，系統性評估CBT-I、植物雌激素、抗憂鬱劑等療法對熱潮紅、失眠及情緒症狀的證據等級，為拒絕或禁用荷爾蒙療法者提供標準化選項。</p>
+      <div class="pico-grid">
+           <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">尋求非荷爾蒙療法的圍絕經期與絕經後女性，含乳癌倖存者及心血管高風險族群</span></div>
+           <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">非荷爾蒙藥物（SSRIs/SNRIs、加巴噴汀、非那雄胺）、認知行為治療失眠(CBT-I)、植物雌激素、生活型態調整</span></div>
+           <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">安慰劑、荷爾蒙療法(HT)、無治療</span></div>
+           <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">熱潮紅頻率/嚴重度、失眠嚴重度指數(ISI)、PSQI評分、生活品質量表、不良事件發生率</span></div>
+         </div>
+      <div class="card-footer">
+        <span class="tag">更年期失眠</span><span class="tag">CBT-I</span><span class="tag">血管舒縮症狀</span><span class="tag">熱潮紅</span><span class="tag">植物雌激素</span><span class="tag">非荷爾蒙療法</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/43049482/" target="_blank" rel="noopener">閱讀原文 &rarr;</a>
+      </div>
+    </div>
+<div class="news-card featured">
+      <div class="card-header">
+        <span class="rank-badge">#3</span>
+        <span class="emoji-icon">🧠</span>
+        <span class="utility-high">高實用性</span>
+      </div>
+      <h3>圍絕經期睡眠障礙與晚年認知功能的縱向關聯</h3>
+      <p class="journal-source">Menopause &middot; Sleep disturbances during perimenopause and later-life cognitive function</p>
+      <p>縱向隊列研究證實圍絕經期持續性失眠與喚醒獨立預測晚年認知衰退風險，提示睡眠干預可能為延緩女性阿茲海默症的關鍵時窗。</p>
+      <div class="pico-grid">
+           <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">社區居住的中年女性（基線圍絕經期），長期追蹤至老年期</span></div>
+           <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">自然觀察：圍絕經期睡眠障礙類型（入睡困難、睡眠維持困難、早醒）與持久性</span></div>
+           <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">無睡眠障礙或睡眠症狀緩解的女性</span></div>
+           <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">晚年期綜合認知分數、執行功能、語言記憶力變化軌跡</span></div>
+         </div>
+      <div class="card-footer">
+        <span class="tag">更年期失眠</span><span class="tag">認知功能</span><span class="tag">圍絕經期</span><span class="tag">睡眠品質</span><span class="tag">阿茲海默症預防</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/42302113/" target="_blank" rel="noopener">閱讀原文 &rarr;</a>
+      </div>
+    </div>
+<div class="news-card featured">
+      <div class="card-header">
+        <span class="rank-badge">#4</span>
+        <span class="emoji-icon">🔬</span>
+        <span class="utility-mid">中實用性</span>
+      </div>
+      <h3>絕經後憂鬱的發炎老化與細胞老化機制：雌激素缺乏、免疫失調與腦老化的連結</h3>
+      <p class="journal-source">FASEB journal &middot; Inflammaging and Cellular Senescence in Postmenopausal Depression: Linking Estrogen Deficiency, Immune Dysregulation, and Brain Aging</p>
+      <p>深度解析雌激素缺乏驅動「發炎老化」與小膠質細胞老化，導致神經發炎、單胺類神經傳遞失調與HPA軸過度激活，統整絕經後憂鬱與失眠的共同病理生理基礎。</p>
+      <div class="pico-grid">
+           <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">絕經後女性（含憂鬱症與非憂鬱對照組）及卵巢切除動物模型</span></div>
+           <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">雌激素缺乏/補充、衰老細胞清除劑、抗發炎策略</span></div>
+           <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">生理雌激素水平維持組、安慰劑/載體對照組</span></div>
+           <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">外周/中樞發炎因子(IL-6, TNF-α)、衰老標記(p16, SA-β-gal)、海馬體神經發生、類憂鬱行為、睡眠結構變化</span></div>
+         </div>
+      <div class="card-footer">
+        <span class="tag">更年期憂鬱</span><span class="tag">發炎指標</span><span class="tag">神經內分泌</span><span class="tag">HPA軸</span><span class="tag">睡眠障礙</span><span class="tag">機制研究</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/43023986/" target="_blank" rel="noopener">閱讀原文 &rarr;</a>
+      </div>
+    </div>
+<div class="news-card featured">
+      <div class="card-header">
+        <span class="rank-badge">#5</span>
+        <span class="emoji-icon">🔥</span>
+        <span class="utility-high">高實用性</span>
+      </div>
+      <h3>生活型態因子與熱潮紅頻率/干擾度關聯：睡眠品質、飲食品質與身體活動的關鍵角色</h3>
+      <p class="journal-source">Menopause &middot; Lifestyle factors associated with hot flash frequency and daily interference: highlighting the role of sleep quality, diet quality and physical activity</p>
+      <p>大型橫斷面研究證實睡眠品質差為熱潮紅頻率增加及日常生活干擾加劇的最強獨立預測因子，形成「熱潮紅↔失眠」惡性循環，強調多維生活型態干預的必要性。</p>
+      <div class="pico-grid">
+           <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">圍絕經期至絕經後中年女性（大型樣本）</span></div>
+           <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">自然觀察：睡眠品質(PSQI)、飲食品質(HEI)、身體活動量(MVPA)、BMI、壓力</span></div>
+           <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">良好睡眠/高飲食品質/高活動量組 vs. 差睡眠/低品質/久坐組</span></div>
+           <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">熱潮紅日頻率、熱潮紅干擾度評分、血管舒縮症狀總負擔</span></div>
+         </div>
+      <div class="card-footer">
+        <span class="tag">血管舒縮症狀</span><span class="tag">熱潮紅</span><span class="tag">睡眠品質</span><span class="tag">生活型態</span><span class="tag">PSQI</span><span class="tag">運動介入</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/42899800/" target="_blank" rel="noopener">閱讀原文 &rarr;</a>
+      </div>
+    </div>
+<div class="news-card featured">
+      <div class="card-header">
+        <span class="rank-badge">#6</span>
+        <span class="emoji-icon">🌿</span>
+        <span class="utility-mid">中實用性</span>
+      </div>
+      <h3>芳香療法改善更年期症狀的系統性回顧與荟萃分析</h3>
+      <p class="journal-source">Journal of obstetrics and gynaecology &middot; Effects of aromatherapy on menopausal symptoms: a systematic review and meta-analysis</p>
+      <p>荟萃分析證實吸入式/按摩式芳香療法（薰衣草、天竺葵等）顯著改善PSQI睡眠品質、焦慮與熱潮紅評分，為臨床提供低風險、高依從性的非藥物輔助療法證據。</p>
+      <div class="pico-grid">
+           <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">經歷自然或手術性更年期的成年女性</span></div>
+           <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">芳香療法（精油吸入、芳香按摩、芳香足浴），療程2-12週</span></div>
+           <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">安慰劑(基底油/無香)、常規照護、待療清單</span></div>
+           <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">PSQI總分、Kupperman指數、熱潮紅次數、HADS焦慮/憂鬱分數</span></div>
+         </div>
+      <div class="card-footer">
+        <span class="tag">更年期失眠</span><span class="tag">睡眠品質</span><span class="tag">焦慮症</span><span class="tag">血管舒縮症狀</span><span class="tag">補充替代醫學</span><span class="tag">PSQI</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/42709539/" target="_blank" rel="noopener">閱讀原文 &rarr;</a>
+      </div>
+    </div>
+<div class="news-card featured">
+      <div class="card-header">
+        <span class="rank-badge">#7</span>
+        <span class="emoji-icon">📊</span>
+        <span class="utility-mid">中實用性</span>
+      </div>
+      <h3>生殖時機與絕經後睡眠障礙的關聯：橫斷面研究</h3>
+      <p class="journal-source">Archives of women's mental health &middot; Association between reproductive timing and sleep disorders in postmenopausal women: a cross-sectional study</p>
+      <p>分析初經年齡、絕經年齡、生育次數等生殖史特徵，發現早發性絕經(&lt;45歲)與手術性絕經顯著增加絕經後失眠與睡眠呼吸中止風險，提示生殖壽命長度為睡眠健康保護因子。</p>
+      <div class="pico-grid">
+           <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">絕經後女性（社區或醫院樣本）</span></div>
+           <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">生殖時機暴露：初經年齡、自然絕經年齡、手術性絕經、生育史、口服避孕藥使用史</span></div>
+           <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">標準生殖時機組（自然絕經45-55歲）</span></div>
+           <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">醫師診斷或量表篩選的失眠症、睡眠呼吸中止、不寧腿症候群、過度嗜睡</span></div>
+         </div>
+      <div class="card-footer">
+        <span class="tag">更年期過渡期</span><span class="tag">睡眠障礙</span><span class="tag">睡眠呼吸中止</span><span class="tag">手術性更年期</span><span class="tag">失眠</span><span class="tag">流行病學</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/43123416/" target="_blank" rel="noopener">閱讀原文 &rarr;</a>
+      </div>
+    </div>
+<div class="news-card featured">
+      <div class="card-header">
+        <span class="rank-badge">#8</span>
+        <span class="emoji-icon">⚖️</span>
+        <span class="utility-mid">中實用性</span>
+      </div>
+      <h3>體成分與愛爾蘭女性圍絕經期症狀嚴重度的關聯</h3>
+      <p class="journal-source">Post reproductive health &middot; Association between body composition and perimenopausal symptom severity in Irish women</p>
+      <p>揭示較高體脂肪百分比與內臟脂肪面積獨立正相關圍絕經期總症狀嚴重度（含睡眠問題、潮熱、關節痛），而非單純BMI，強調體成分重組優於體重控制的臨床價值。</p>
+      <div class="pico-grid">
+           <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">愛爾蘭圍絕經期女性（40-55歲）</span></div>
+           <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">體成分指標：體脂肪率、內臟脂肪面積(VFA)、骨骼肌指數、BMI、腰臀比</span></div>
+           <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">正常體脂/低內臟脂肪組 vs. 高體脂/高內臟脂肪組</span></div>
+           <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">更年期評分量表(MRS)總分及次量表(躯體/心理/泌尿生殖道)、睡眠問題分項</span></div>
+         </div>
+      <div class="card-footer">
+        <span class="tag">更年期過渡期</span><span class="tag">血管舒縮症狀</span><span class="tag">睡眠品質</span><span class="tag">生活型態</span><span class="tag">運動介入</span><span class="tag">體成分</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/42592959/" target="_blank" rel="noopener">閱讀原文 &rarr;</a>
+      </div>
+    </div></div>
+
+  <div class="section"><div class="section-title"><span class="section-icon">📖</span>其他值得關注的文獻</div><div class="news-card">
+      <div class="card-header-row">
+        <span class="emoji-sm">🧠</span>
+        <span class="utility-mid utility-sm">中</span>
+      </div>
+      <h3>超越肌酸：圍絕經期症狀的區域性大腦代謝相關性</h3>
+      <p class="journal-source">Neuroscience letters</p>
+      <p>磁波波譜研究發現特定腦區（如前扣帶回、海馬體）膽鹼/肌酸比值變化與圍絕經期認知抱怨、睡眠障礙及情緒症狀嚴重度相關，提供症狀的神經影像學生物標記潛力。</p>
+      <div class="card-footer">
+        <span class="tag">圍絕經期</span><span class="tag">認知功能</span><span class="tag">睡眠障礙</span><span class="tag">神經影像</span><span class="tag">機制研究</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/43126240/" target="_blank" rel="noopener">PubMed &rarr;</a>
+      </div>
+    </div>
+<div class="news-card">
+      <div class="card-header-row">
+        <span class="emoji-sm">💬</span>
+        <span class="utility-mid utility-sm">中</span>
+      </div>
+      <h3>手術性更年期對性生活的影響與女性因應策略：現象學研究</h3>
+      <p class="journal-source">Archives of sexual behavior</p>
+      <p>質性研究深入探討手術性更年期女性經歷的性功能劇變、身體意象崩解與伴侶關係張力，揭示醫療團隊在術前諮詢與長期性健康支持上的缺口。</p>
+      <div class="card-footer">
+        <span class="tag">手術性更年期</span><span class="tag">性功能</span><span class="tag">生活品質</span><span class="tag">質性研究</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/43113931/" target="_blank" rel="noopener">PubMed &rarr;</a>
+      </div>
+    </div>
+<div class="news-card">
+      <div class="card-header-row">
+        <span class="emoji-sm">🎗️</span>
+        <span class="utility-high utility-sm">高</span>
+      </div>
+      <h3>荷爾蒙受體陽性乳癌經前女性的長期患者報告預後</h3>
+      <p class="journal-source">ESMO open</p>
+      <p>追蹤內分泌治療誘發更年期症狀（關節痛、潮熱、失眠、性功能障礙）對長期生存品質的持續衝擊，呼應臨床需整合症狀管理於癌症倖存者照護路徑。</p>
+      <div class="card-footer">
+        <span class="tag">乳癌倖存者</span><span class="tag">治療誘發更年期</span><span class="tag">睡眠品質</span><span class="tag">生活品質</span><span class="tag">非荷爾蒙療法</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/43112732/" target="_blank" rel="noopener">PubMed &rarr;</a>
+      </div>
+    </div>
+<div class="news-card">
+      <div class="card-header-row">
+        <span class="emoji-sm">🌍</span>
+        <span class="utility-low utility-sm">低</span>
+      </div>
+      <h3>撒哈拉以南非洲女性的生殖健康之外：隱形與服務不足</h3>
+      <p class="journal-source">Climacteric</p>
+      <p>呼籲關注資源匱乏地區中年女性面臨的更年期症狀、骨質疏鬆、心血管風險與癌症篩檢的雙重負擔，倡導將更年期照護納入初級衛生照護體系。</p>
+      <div class="card-footer">
+        <span class="tag">全球健康</span><span class="tag">健康不平等</span><span class="tag">更年期過渡期</span><span class="tag">公共衛生</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/43111865/" target="_blank" rel="noopener">PubMed &rarr;</a>
+      </div>
+    </div>
+<div class="news-card">
+      <div class="card-header-row">
+        <span class="emoji-sm">🥗</span>
+        <span class="utility-mid utility-sm">中</span>
+      </div>
+      <h3>老化大腦的營養策略：整合飲食與生活型態干預</h3>
+      <p class="journal-source">Neuroscience applied</p>
+      <p>綜述地中海飲食、MIND飲食、多酚類與Omega-3對抗神經發炎、維持腦白質完整性的機制，並探討睡眠與運動的協同效應，為更年期腦健康提供營養處方藍圖。</p>
+      <div class="card-footer">
+        <span class="tag">營養與睡眠</span><span class="tag">認知功能</span><span class="tag">抗發炎</span><span class="tag">生活型態</span><span class="tag">腦健康</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/43107077/" target="_blank" rel="noopener">PubMed &rarr;</a>
+      </div>
+    </div>
+<div class="news-card">
+      <div class="card-header-row">
+        <span class="emoji-sm">🐀</span>
+        <span class="utility-low utility-sm">低</span>
+      </div>
+      <h3>卵巢切除而非間歇性中度缺氧促進成年雌性大鼠呼吸不穩定與肥胖風險</h3>
+      <p class="journal-source">Experimental physiology</p>
+      <p>動物實驗證實雌激素缺乏本身即導致呼吸控制不穩定（睡眠呼吸中止前兆）與代謝失調，且非單純缺氧所致，強調絕經後睡呼中風險的內分泌病因。</p>
+      <div class="card-footer">
+        <span class="tag">睡眠呼吸中止</span><span class="tag">動物實驗</span><span class="tag">機制研究</span><span class="tag">雌激素缺乏</span><span class="tag">代謝症候群</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/42786687/" target="_blank" rel="noopener">PubMed &rarr;</a>
+      </div>
+    </div>
+<div class="news-card">
+      <div class="card-header-row">
+        <span class="emoji-sm">😠</span>
+        <span class="utility-mid utility-sm">中</span>
+      </div>
+      <h3>更年期過渡期憤怒與易怒的生物心理社會預測因子：縱向研究</h3>
+      <p class="journal-source">Psychoneuroendocrinology</p>
+      <p>縱向追蹤發現睡眠品質差、壓力感知高、E2波動大及心理韌性低共同預測過渡期易怒情緒，揭示睡眠干預可能緩解更年期特有的情緒失調。</p>
+      <div class="card-footer">
+        <span class="tag">更年期過渡期</span><span class="tag">情緒調節</span><span class="tag">睡眠品質</span><span class="tag">心理社會因素</span><span class="tag">縱向研究</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/42784922/" target="_blank" rel="noopener">PubMed &rarr;</a>
+      </div>
+    </div>
+<div class="news-card">
+      <div class="card-header-row">
+        <span class="emoji-sm">🏥</span>
+        <span class="utility-low utility-sm">低</span>
+      </div>
+      <h3>實體器官移植接受者的更年期經驗</h3>
+      <p class="journal-source">Progress in transplantation</p>
+      <p>探討免疫抑制劑與類固醇交互作用下，移植病人提早更年期、骨質流失與睡眠障礙的特殊臨床樣貌，強調需跨科整合的個體化管理。</p>
+      <div class="card-footer">
+        <span class="tag">器官移植</span><span class="tag">藥物誘發更年期</span><span class="tag">睡眠障礙</span><span class="tag">特殊族群</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/42684863/" target="_blank" rel="noopener">PubMed &rarr;</a>
+      </div>
+    </div>
+<div class="news-card">
+      <div class="card-header-row">
+        <span class="emoji-sm">📚</span>
+        <span class="utility-mid utility-sm">中</span>
+      </div>
+      <h3>更年期生理與荷爾蒙療法的角色</h3>
+      <p class="journal-source">Advances in physiology education</p>
+      <p>教學導向綜述，系統梳理下丘腦-垂體-卵巢軸老化、雌激素受體亞型分佈與HT時機假說，適合作為醫學教育與臨床決策的基礎知識釐清。</p>
+      <div class="card-footer">
+        <span class="tag">更年期生理</span><span class="tag">荷爾蒙療法</span><span class="tag">時機假說</span><span class="tag">醫學教育</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/42661457/" target="_blank" rel="noopener">PubMed &rarr;</a>
+      </div>
+    </div>
+<div class="news-card">
+      <div class="card-header-row">
+        <span class="emoji-sm">✉️</span>
+        <span class="utility-mid utility-sm">中</span>
+      </div>
+      <h3>致編輯信：關於圍絕經期/絕經後慢性失眠藥物與非藥物治療的系統性回顧</h3>
+      <p class="journal-source">Sleep medicine</p>
+      <p>針對既往荟萃分析方法學提出質疑：異質性過高、CBT-I研究納入標準不一、藥物劑量換算爭議，呼籲謹慎解讀療效量數。</p>
+      <div class="card-footer">
+        <span class="tag">更年期失眠</span><span class="tag">CBT-I</span><span class="tag">系統性回顧</span><span class="tag">方法學批判</span><span class="tag">循證醫學</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/42594774/" target="_blank" rel="noopener">PubMed &rarr;</a>
+      </div>
+    </div>
+<div class="news-card">
+      <div class="card-header-row">
+        <span class="emoji-sm">❤️</span>
+        <span class="utility-high utility-sm">高</span>
+      </div>
+      <h3>老年女性睡眠參數與心代謝健康的關聯：橫斷面研究</h3>
+      <p class="journal-source">Nutrition, metabolism, and cardiovascular diseases</p>
+      <p>體動儀測量顯示睡眠效率低、喚醒時間長、睡眠中點偏晚獨立關聯胰島素阻抗、高三酸甘油酯與代謝症候群，強化睡眠作為心代謝風險生物標記的定位。</p>
+      <div class="card-footer">
+        <span class="tag">睡眠品質</span><span class="tag">心代謝風險</span><span class="tag">體動儀</span><span class="tag">胰島素阻抗</span><span class="tag">絕經後</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/42586905/" target="_blank" rel="noopener">PubMed &rarr;</a>
+      </div>
+    </div>
+<div class="news-card">
+      <div class="card-header-row">
+        <span class="emoji-sm">✉️</span>
+        <span class="utility-mid utility-sm">中</span>
+      </div>
+      <h3>回應致編輯信：關於更年期失眠治療荟萃分析的作者回應</h3>
+      <p class="journal-source">Sleep medicine</p>
+      <p>原作者回應方法學質疑，闡述異質性來源、亞組分析策略與臨床適用性，並承認需更多大樣本RCT驗證CBT-I在更年期族群的長期效益。</p>
+      <div class="card-footer">
+        <span class="tag">更年期失眠</span><span class="tag">CBT-I</span><span class="tag">荟萃分析</span><span class="tag">學術對話</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/42580293/" target="_blank" rel="noopener">PubMed &rarr;</a>
+      </div>
+    </div>
+<div class="news-card">
+      <div class="card-header-row">
+        <span class="emoji-sm">🤝</span>
+        <span class="utility-mid utility-sm">中</span>
+      </div>
+      <h3>阿茲海默症照顧者的睡眠品質與照顧負擔：聚焦性別差異</h3>
+      <p class="journal-source">Sleep medicine</p>
+      <p>女性照顧者呈現較差睡眠品質、較高憂鬱分數與較大照顧負擔，且睡眠中介了壓力對健康的不利影響，凸顯中年女性雙重角色（照顧者/更年期）的脆弱性。</p>
+      <div class="card-footer">
+        <span class="tag">睡眠品質</span><span class="tag">照顧者壓力</span><span class="tag">性別差異</span><span class="tag">憂鬱症</span><span class="tag">中年女性</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/42580292/" target="_blank" rel="noopener">PubMed &rarr;</a>
+      </div>
+    </div>
+<div class="news-card">
+      <div class="card-header-row">
+        <span class="emoji-sm">🇨🇦</span>
+        <span class="utility-mid utility-sm">中</span>
+      </div>
+      <h3>更年期與荷爾蒙療法關聯飲食攝取、身體活動、睡眠及生活指標達成度：加拿大老化縱向研究</h3>
+      <p class="journal-source">Menopause</p>
+      <p>大型隊列發現接受荷爾蒙療法女性較傾向符合運動與睡眠指標，但因果關係不明；未使用HT的早發性絕經女性生活型態最差，為高風險干預目標族群。</p>
+      <div class="card-footer">
+        <span class="tag">荷爾蒙療法</span><span class="tag">生活型態</span><span class="tag">睡眠品質</span><span class="tag">大型隊列</span><span class="tag">健康行為</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/42299899/" target="_blank" rel="noopener">PubMed &rarr;</a>
+      </div>
+    </div>
+<div class="news-card">
+      <div class="card-header-row">
+        <span class="emoji-sm">💑</span>
+        <span class="utility-mid utility-sm">中</span>
+      </div>
+      <h3>絕經後女性睡眠參數與性生活品質的關聯</h3>
+      <p class="journal-source">Gynecological endocrinology</p>
+      <p>PSQI評分與睡眠潛伏期延長顯著負相關女性性功能指數(FSFI)總分及慾望/興奮/潤滑次量表，支持將睡眠評估納入更年期性健康常規門診。</p>
+      <div class="card-footer">
+        <span class="tag">睡眠品質</span><span class="tag">性功能</span><span class="tag">絕經後</span><span class="tag">PSQI</span><span class="tag">生活品質</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/42192589/" target="_blank" rel="noopener">PubMed &rarr;</a>
+      </div>
+    </div>
+<div class="news-card">
+      <div class="card-header-row">
+        <span class="emoji-sm">🧩</span>
+        <span class="utility-mid utility-sm">中</span>
+      </div>
+      <h3>簡報：公保自閉症族群症狀性更年期的低識別率</h3>
+      <p class="journal-source">Journal of autism and developmental disorders</p>
+      <p>揭示自閉症女性在公共醫療體系中更年期症狀（含睡眠障礙、情緒失調）極易被誤屬自閉特質而延遲診治，呼籲建立神經多樣性友善的更年期照護路徑。</p>
+      <div class="card-footer">
+        <span class="tag">自閉症</span><span class="tag">神經多樣性</span><span class="tag">更年期過渡期</span><span class="tag">睡眠障礙</span><span class="tag">健康不平等</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/39210156/" target="_blank" rel="noopener">PubMed &rarr;</a>
+      </div>
+    </div></div>
+
+  <div class="topic-section section"><div class="section-title"><span class="section-icon">📊</span>主題分佈</div><div class="topic-row">
+        <span class="topic-name">更年期失眠</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:100%"></div></div>
+        <span class="topic-count">5</span>
+      </div>
+<div class="topic-row">
+        <span class="topic-name">血管舒縮症狀</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:80%"></div></div>
+        <span class="topic-count">4</span>
+      </div>
+<div class="topic-row">
+        <span class="topic-name">認知功能</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:60%"></div></div>
+        <span class="topic-count">3</span>
+      </div>
+<div class="topic-row">
+        <span class="topic-name">非荷爾蒙療法</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:60%"></div></div>
+        <span class="topic-count">3</span>
+      </div>
+<div class="topic-row">
+        <span class="topic-name">生活型態</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:60%"></div></div>
+        <span class="topic-count">3</span>
+      </div>
+<div class="topic-row">
+        <span class="topic-name">荷爾蒙療法</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:40%"></div></div>
+        <span class="topic-count">2</span>
+      </div>
+<div class="topic-row">
+        <span class="topic-name">更年期憂鬱</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:40%"></div></div>
+        <span class="topic-count">2</span>
+      </div>
+<div class="topic-row">
+        <span class="topic-name">睡眠呼吸中止</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:40%"></div></div>
+        <span class="topic-count">2</span>
+      </div>
+<div class="topic-row">
+        <span class="topic-name">手術性更年期</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:40%"></div></div>
+        <span class="topic-count">2</span>
+      </div>
+<div class="topic-row">
+        <span class="topic-name">機制研究</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:40%"></div></div>
+        <span class="topic-count">2</span>
+      </div>
+<div class="topic-row">
+        <span class="topic-name">乳癌倖存者</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:20%"></div></div>
+        <span class="topic-count">1</span>
+      </div>
+<div class="topic-row">
+        <span class="topic-name">補充替代醫學</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:20%"></div></div>
+        <span class="topic-count">1</span>
+      </div>
+<div class="topic-row">
+        <span class="topic-name">全球健康</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:20%"></div></div>
+        <span class="topic-count">1</span>
+      </div>
+<div class="topic-row">
+        <span class="topic-name">特殊族群</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:20%"></div></div>
+        <span class="topic-count">1</span>
+      </div></div>
+
+  <div class="keywords-section section"><div class="section-title"><span class="section-icon">🔑</span>關鍵字</div><div class="keywords"><span class="keyword">更年期失眠</span><span class="keyword">血管舒縮症狀</span><span class="keyword">認知功能</span><span class="keyword">非荷爾蒙療法</span><span class="keyword">CBT-I</span><span class="keyword">發炎老化</span><span class="keyword">生活型態</span><span class="keyword">睡眠品質</span><span class="keyword">荷爾蒙療法</span><span class="keyword">手術性更年期</span></div></div>
+
+  <div class="links-section">
+    <a href="https://www.leepsyclinic.com/" class="link-card" target="_blank" rel="noopener">
+      <span class="link-icon">🏥</span>
+      <span class="link-info">
+        <span class="link-name">李政洋身心診所</span>
+        <span class="link-desc">專業身心科門診，守護您的心理健康</span>
+      </span>
+      <span class="link-arrow">&rarr;</span>
+    </a>
+    <a href="https://blog.leepsyclinic.com/" class="link-card" target="_blank" rel="noopener">
+      <span class="link-icon">📨</span>
+      <span class="link-info">
+        <span class="link-name">訂閱電子報</span>
+        <span class="link-desc">李政洋身心診所部落格，定期獲得最新衛教資訊</span>
+      </span>
+      <span class="link-arrow">&rarr;</span>
+    </a>
+    <a href="https://buymeacoffee.com/CYlee" class="link-card" target="_blank" rel="noopener">
+      <span class="link-icon">☕</span>
+      <span class="link-info">
+        <span class="link-name">Buy Me a Coffee</span>
+        <span class="link-desc">支持本研究日報持續運作</span>
+      </span>
+      <span class="link-arrow">&rarr;</span>
+    </a>
+  </div>
+
+  <footer>
+    <span>資料來源：PubMed &middot; 分析模型：nvidia/nemotron-3-ultra-550b-a55b</span>
+    <span><a href="https://github.com/u8901006/menopause-insomnia">GitHub</a></span>
+  </footer>
+</div>
+</body>
+</html>
